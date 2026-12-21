@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Technical Artist in Shanghai. Houdini–UE5 foliage wind pipeline, editor tools, CAD asset processing and real-time optimization." data-zh="尹意，技术美术，上海。Houdini–UE5 植被风动管线、编辑器工具、CAD 资产处理与实时性能优化。" name="description"/>
+<title data-zh="尹意 · 技术美术作品集">Yi Yin · Technical Artist</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.cuts{display:grid;grid-template-columns:1.65fr 1fr;gap:28px;align-items:center;margin-bottom:28px}
+.cuts p{margin-bottom:.75em;max-width:44ch;text-wrap:pretty}
+.cuts h3{margin:0 0 8px}
+.cuts video,.cuts img.still{aspect-ratio:auto}
+.terrain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-top:16px}
+.terrain-grid img{aspect-ratio:840/704}
+.offshore-top{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:center;margin-bottom:22px}
+.offshore-top .production{grid-template-columns:1fr;gap:18px;margin:0}
+.offshore-top .production p{padding-right:0;max-width:none}
+.platform-wide{overflow:hidden}
+.platform-wide img{transform:scale(2.05);transform-origin:19% 39%}
+#purrfect-brews h3:first-of-type{margin-top:6px}
+@media screen and (max-width:740px){
+ .cuts,.offshore-top{grid-template-columns:1fr;gap:14px}
+ .cuts{margin-bottom:24px}
+ .terrain-grid{grid-template-columns:repeat(3,1fr);gap:8px}
+ .watercolor figure:last-child{grid-column:1/-1}
+}
+@media print{
+ .cuts,.offshore-top{grid-template-columns:1.5fr 1fr;gap:18px}
+}
+</style>
+<header>
+  <h1 data-zh="尹意">Yi Yin</h1>
+  <p data-zh="技术美术 · 管线与工具">Technical Artist · Pipeline &amp; Tools</p>
+  <a href="mailto:yinyiwork7012@gmail.com">yinyiwork7012@gmail.com ↗</a>
+  <nav aria-label="Language / 语言" hidden=""><button aria-pressed="true" lang="en" type="button">EN</button><span aria-hidden="true">/</span><button aria-pressed="false" lang="zh-CN" type="button">中文</button></nav>
+</header>
+<main>
+
+<section id="vegetation">
+  <div class="title"><span>01</span><h2 data-zh="Houdini–UE5 植被风动管线">Houdini–UE5 Foliage Wind Pipeline</h2><small data-zh="商业项目">Commercial project</small></div>
+  <p data-zh="面向库内静态植被搭建 Houdini–UE5 风动管线：按几何特征识别部件、分类生成骨架并重建枝干层级，接入 UE5 全局风场。">I built an automated Houdini–UE5 foliage wind pipeline for existing static assets. The system classifies components by geometry, generates skeletons by type and reconstructs branch hierarchies for a unified UE5 wind field.</p>
+
+  <div class="cuts">
+    <figure>
+      <video aria-label="PP2 · Multi-stem shrub" controls="" data-zh="PP2 · 多茎灌木" loop="" muted="" playsinline="" poster="../media/pipe-pp2-shrub.webp" preload="metadata" src="../media/pipe-pp2-shrub.mp4"></video>
+      <img alt="PP2 · Multi-stem shrub" class="still" data-zh="PP2 · 多茎灌木" src="../media/pipe-pp2-shrub.webp"/>
+    </figure>
+    <div>
+      <h3 data-zh="PP2 · 多茎灌木">PP2 · Multi-stem shrub</h3>
+      <p data-zh="标记全局根部后，自动识别部件、生成基础骨架并重建枝干层级。">Once the global roots are marked, the tool classifies components, generates a base skeleton and rebuilds branch hierarchies.</p>
+    </div>
+  </div>
+
+  <div class="cuts">
+    <figure>
+      <video aria-label="PP2 · Black alder" controls="" data-zh="PP2 · 黑桤木" loop="" muted="" playsinline="" poster="../media/pipe-pp2-alder.webp" preload="metadata" src="../media/pipe-pp2-alder.mp4"></video>
+      <img alt="PP2 · Black alder" class="still" data-zh="PP2 · 黑桤木" loading="lazy" src="../media/pipe-pp2-alder.webp"/>
+    </figure>
+    <div>
+      <h3 data-zh="PP2 · 黑桤木">PP2 · Black alder</h3>
+      <p data-zh="分阶段检查主干识别、骨架生成、枝干流向与根部。">The tool provides separate views of the main trunk, skeleton, branch flow and roots.</p>
+    </div>
+  </div>
+
+  <div class="cuts">
+    <figure>
+      <video aria-label="VAT · Palm" controls="" data-zh="VAT · 棕榈" loop="" muted="" playsinline="" poster="../media/pipe-vat-palm.webp" preload="none" src="../media/pipe-vat-palm.mp4"></video>
+      <img alt="VAT · Palm" class="still" data-zh="VAT · 棕榈" loading="lazy" src="../media/pipe-vat-palm.webp"/>
+    </figure>
+    <div>
+      <h3 data-zh="VAT · 棕榈">VAT · Palm</h3>
+      <p data-zh="红色表示叶片固定点范围，右侧面板可调节固定范围与约束网格密度。">Red marks the pinned frond areas, and the panel on the right adjusts pin range and constraint mesh density.</p>
+    </div>
+  </div>
+
+  <div class="cuts">
+    <figure>
+      <video aria-label="UE5 · Hydrangea hierarchy" controls="" data-zh="UE5 · 绣球层级" loop="" muted="" playsinline="" poster="../media/pipe-ue-layers.webp" preload="none" src="../media/pipe-ue-layers.mp4"></video>
+      <img alt="UE5 · Hydrangea hierarchy" class="still" data-zh="UE5 · 绣球层级" loading="lazy" src="../media/pipe-ue-layers.webp"/>
+    </figure>
+    <div>
+      <h3 data-zh="UE5 · 绣球层级">UE5 · Hydrangea hierarchy</h3>
+      <p data-zh="左侧为完整植株，右侧按花、叶、枝干逐层拆分显示。">The plant on the left stays intact while the right isolates flowers, leaves and stems by level.</p>
+    </div>
+  </div>
+
+  <div class="cuts">
+    <figure>
+      <video aria-label="UE5 · Scene-wide wind" controls="" data-zh="UE5 · 全局风场" loop="" muted="" playsinline="" poster="../media/pipe-ue-wind-dir.webp" preload="none" src="../media/pipe-ue-wind-dir.mp4"></video>
+      <img alt="UE5 · Scene-wide wind" class="still" data-zh="UE5 · 全局风场" loading="lazy" src="../media/pipe-ue-wind-dir.webp"/>
+    </figure>
+    <div>
+      <h3 data-zh="UE5 · 全局风场">UE5 · Scene-wide wind</h3>
+      <p data-zh="通过一个蓝图和材质参数集合（MPC）统一控制风向与风速。">A single Blueprint and Material Parameter Collection (MPC) control wind direction and speed across the scene.</p>
+    </div>
+  </div>
+
+  <div class="diagnostic">
+    <h3 data-zh="UE5 · TSR 拖影">UE5 · TSR ghosting</h3>
+    <p data-zh="通过 Previous Frame Switch 补入上一帧风动偏移，恢复运动矢量。">Previous Frame Switch supplies the previous frame’s wind offset to restore foliage motion vectors.</p>
+  </div>
+  <div class="motion-test">
+    <figure class="vectors">
+      <video aria-label="Motion vectors" controls="" data-zh="运动矢量" loop="" muted="" playsinline="" poster="../media/vectors.webp" preload="none" src="../media/vectors.mp4"></video>
+      <img alt="Motion vectors" class="still" data-zh="运动矢量" loading="lazy" src="../media/vectors.webp"/>
+      <figcaption data-zh="运动矢量">Motion vectors</figcaption>
+    </figure>
+    <figure class="tsr">
+      <video aria-label="Same frame comparison of TSR ghosting" controls="" data-zh="TSR 同帧拖影对照" loop="" muted="" playsinline="" poster="../media/tsr.webp" preload="none" src="../media/tsr.mp4"></video>
+      <img alt="Same frame comparison of TSR ghosting" class="still" data-zh="TSR 同帧拖影对照" loading="lazy" src="../media/tsr.webp"/>
+      <figcaption><span data-zh="未计入上一帧 WPO">Without previous-frame WPO</span><span data-zh="计入上一帧 WPO">With previous-frame WPO</span></figcaption>
+    </figure>
+  </div>
+  <small class="test-note"><span class="copy" data-zh="TSR · 空间采样 1 × 时间采样 1 · 运动模糊 0.1 · 第 103 帧">TSR · 1 spatial × 1 temporal sample · Motion blur 0.1 · Frame 103</span><span class="speed" data-zh=" · 0.5 倍速回放"> · Half-speed replay</span></small>
+  <div class="closeups">
+    <figure><div><img alt="Without previous-frame WPO" data-zh="未计入上一帧 WPO" loading="lazy" src="../media/tsr.webp"/></div><figcaption data-zh="未计入上一帧 WPO">Without previous-frame WPO</figcaption></figure>
+    <figure><div><img alt="With previous-frame WPO" data-zh="计入上一帧 WPO" loading="lazy" src="../media/tsr.webp"/></div><figcaption data-zh="计入上一帧 WPO">With previous-frame WPO</figcaption></figure>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="title"><span>02</span><h2>IslandGen</h2><small data-zh="个人项目">Personal project</small></div>
+  <div class="island">
+    <div>
+      <video aria-label="IslandGen terrain variations at double speed" controls="" data-zh="IslandGen 地形生成过程，2 倍速" loop="" muted="" playsinline="" poster="../media/pipe-island.webp" preload="metadata" src="../media/pipe-island.mp4"></video>
+      <img alt="IslandGen terrain and editor controls" class="still" data-zh="IslandGen 地形与工具面板" loading="lazy" src="../media/pipe-island.webp"/>
+    </div>
+    <div>
+      <p data-zh="通过 UE5 编辑器工具面板（EUW）调用 HDA，按种子与预设生成不同岛形。">A UE5 Editor Utility Widget (EUW) drives an HDA to generate island variations by seed and preset.</p>
+      <p data-zh="重新生成时只更新指定的 Landscape 编辑图层，不影响其他图层。">Each regeneration updates only the selected Landscape edit layer, leaving other layers intact.</p>
+      <small data-zh="编辑器录屏 · 2 倍速">Editor capture · 2× speed</small>
+    </div>
+  </div>
+  <div class="terrain-grid">
+    <figure><img src="../media/island-erosion.webp" loading="lazy" alt="Eroded coast" data-zh="自然侵蚀海岸"><figcaption data-zh="自然侵蚀海岸 · 种子 609301">Eroded coast · Seed 609301</figcaption></figure>
+    <figure><img src="../media/island-broken.webp" loading="lazy" alt="Broken coast" data-zh="破碎海岸"><figcaption data-zh="破碎海岸 · 种子 847254">Broken coast · Seed 847254</figcaption></figure>
+    <figure><img src="../media/island-broken2.webp" loading="lazy" alt="Broken coast" data-zh="破碎海岸"><figcaption data-zh="破碎海岸 · 种子 85543">Broken coast · Seed 85543</figcaption></figure>
+  </div>
+</section>
+
+<section id="offshore-wind">
+  <div class="title"><span>03</span><h2 data-zh="海上风电场">Offshore Wind Farm</h2><small data-zh="商业项目">Commercial project</small></div>
+  <div class="offshore-top">
+    <figure>
+      <div class="platform-wide"><img alt="Offshore platform in Unreal" data-zh="UE 中的海上平台" loading="lazy" src="../media/I016.webp"/></div>
+      <figcaption data-zh="UE 中的海上平台">Offshore platform in Unreal</figcaption>
+    </figure>
+    <div class="production">
+      <div>
+        <h3 data-zh="CAD 减面与光照贴图 UV">CAD reduction &amp; lightmap UVs</h3>
+        <p data-zh="用 Python 和 Pixyz 对 SolidWorks 模型自动减面，并用 MAXScript 开发 3ds Max 插件，批量展开光照贴图 UV。">I automated SolidWorks mesh reduction with Python and Pixyz, and wrote a MAXScript plugin in 3ds Max to unwrap lightmap UVs in batches.</p>
+      </div>
+    </div>
+  </div>
+  <div class="weather">
+    <figure><img alt="Daylight" data-zh="日间" height="540" loading="lazy" src="../media/I017.webp" width="960"/><figcaption data-zh="日间">Daylight</figcaption></figure>
+    <figure><img alt="Sunset" data-zh="日落" height="540" loading="lazy" src="../media/I021.webp" width="960"/><figcaption data-zh="日落">Sunset</figcaption></figure>
+  </div>
+</section>
+
+<section id="purrfect-brews">
+  <div class="title"><span>04</span><h2>Purrfect Brews</h2><small data-zh="团队项目">Team project</small></div>
+  <h3 data-zh="程序化水晶">Procedural crystals</h3>
+  <p data-zh="在 Houdini 中搭建水晶簇生成器，配套 UE 材质按位置与朝向自动变色。">A Houdini generator creates crystal clusters paired with an Unreal material that shifts color by position and orientation.</p>
+  <div class="grid crystals">
+    <figure><img alt="Houdini generator" data-zh="Houdini 生成器" height="540" loading="lazy" src="../media/B004.webp" width="960"/><figcaption data-zh="Houdini 生成器">Houdini generator</figcaption></figure>
+    <figure><img alt="Unreal material" data-zh="UE 材质节点" height="540" loading="lazy" src="../media/B017.webp" width="960"/><figcaption data-zh="UE 材质节点">Unreal material</figcaption></figure>
+    <figure><img alt="Crystal variations" data-zh="形态与配色变体" height="540" loading="lazy" src="../media/B002.webp" width="960"/><figcaption data-zh="形态与配色变体">Crystal variations</figcaption></figure>
+  </div>
+  <h3 data-zh="水彩后处理 Shader">Watercolor post-process shader</h3>
+  <p data-zh="负责水彩后处理 Shader，迭代描边、金属表现与屏幕空间雾。">I developed the watercolor post-process shader, iterating on outlines, metallic shading and screen-space fog.</p>
+  <div class="grid watercolor">
+    <figure><img alt="Base color &amp; outlines" data-zh="基础色块与描边" height="540" loading="lazy" src="../media/B008.webp" width="960"/><figcaption data-zh="基础色块与描边">Base color &amp; outlines</figcaption></figure>
+    <figure><img alt="Screen-space fog" data-zh="屏幕空间雾" height="540" loading="lazy" src="../media/B011.webp" width="960"/><figcaption data-zh="屏幕空间雾">Screen-space fog</figcaption></figure>
+    <figure><img alt="In-game result" data-zh="游戏实机画面" height="540" loading="lazy" src="../media/B019.webp" width="960"/><figcaption data-zh="游戏实机画面">In-game result</figcaption></figure>
+  </div>
+</section>
+
+<section id="flowered-corner">
+  <div class="title"><span>05</span><h2>The Flowered Corner</h2><small data-zh="个人项目">Personal project</small></div>
+  <p data-zh="独立完成全流程场景制作，从建模到材质，到最终的场景搭建与打光。">Solo full-environment production, from modeling and materials to final scene assembly and lighting.</p>
+  <div class="hero">
+    <img alt="Sunlight on the stone steps of a flower-lined courtyard" data-zh="阳光洒在开满鲜花的庭院石阶上" height="540" loading="lazy" src="../media/F003.webp" width="960"/>
+    <div>
+      <figure><img alt="Five procedural materials for painted wood, roof tiles, masonry and paving" data-zh="木材、瓦片、墙面与铺地的五种程序化材质" loading="lazy" src="../media/F007.webp"/><figcaption>Substance Designer</figcaption></figure>
+      <figure><img alt="Flowering shrubs, small plants and scattered petals" data-zh="开花灌木、草本植物与散落的花瓣" loading="lazy" src="../media/F001.webp"/><figcaption data-zh="植被资产">Foliage assets</figcaption></figure>
+    </div>
+  </div>
+  <div class="stages">
+    <figure><img alt="Untextured courtyard" data-zh="庭院白模" loading="lazy" src="../media/FV1_01.webp"/><figcaption data-zh="白模">Blockout</figcaption></figure>
+    <figure><img alt="Stone walls and painted shutters" data-zh="石墙和百叶窗材质" loading="lazy" src="../media/FV1_02.webp"/><figcaption data-zh="基础材质">Base materials</figcaption></figure>
+    <figure><img alt="Shrubs framing the doorway" data-zh="门前的灌木" loading="lazy" src="../media/FV1_03.webp"/><figcaption data-zh="植被布置">Foliage placement</figcaption></figure>
+    <figure><img alt="Direct sunlight and cast shadows across the steps" data-zh="石阶上的光影" loading="lazy" src="../media/F012.webp"/><figcaption data-zh="灯光调整">Lighting</figcaption></figure>
+  </div>
+</section>
+
+</main>
+<footer><span class="copy" data-zh="尹意　/　上海">Yi Yin &nbsp; / &nbsp; Shanghai </span><a href="mailto:yinyiwork7012@gmail.com">yinyiwork7012@gmail.com ↗</a></footer>
+<script src="../language.js"></script><script src="../playback.js"></script>
+</html>

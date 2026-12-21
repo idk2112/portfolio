@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Environment art, procedural vegetation and real-time shading by Yi Yin, Technical Artist in Shanghai." data-zh="尹意，技术美术，上海。场景制作、程序化植被、实时渲染与工具开发。" name="description"/>
+<title data-zh="尹意 · 技术美术作品集">Yi Yin · Technical Artist</title>
+<link rel="stylesheet" href="../style.css">
+<header>
+  <h1 data-zh="尹意">Yi Yin</h1>
+  <p data-zh="技术美术 · 场景与渲染">Technical Artist · Environments &amp; Rendering</p>
+  <a href="mailto:yinyiwork7012@gmail.com">yinyiwork7012@gmail.com ↗</a>
+  <nav aria-label="Language / 语言" hidden=""><button aria-pressed="true" lang="en" type="button">EN</button><span aria-hidden="true">/</span><button aria-pressed="false" lang="zh-CN" type="button">中文</button></nav>
+</header>
+<main>
+
+<section id="flowered-corner">
+  <div class="title"><span>01</span><h2>The Flowered Corner</h2><small data-zh="个人项目">Personal project</small></div>
+  <p data-zh="独立完成全流程场景制作，从建模到材质，到最终的场景搭建与打光。">Solo full-environment production, from modeling and materials to final scene assembly and lighting.</p>
+  <div class="hero">
+    <img alt="Sunlight on the stone steps of a flower-lined courtyard" data-zh="阳光洒在开满鲜花的庭院石阶上" height="540" src="../media/F003.webp" width="960"/>
+    <div>
+      <figure><img alt="Five procedural materials for painted wood, roof tiles, masonry and paving" data-zh="木材、瓦片、墙面与铺地的五种程序化材质" src="../media/F007.webp"/><figcaption>Substance Designer</figcaption></figure>
+      <figure><img alt="Flowering shrubs, small plants and scattered petals" data-zh="开花灌木、草本植物与散落的花瓣" src="../media/F001.webp"/><figcaption data-zh="植被资产">Foliage assets</figcaption></figure>
+    </div>
+  </div>
+  <div class="stages">
+    <figure><img alt="Untextured courtyard" data-zh="庭院白模" src="../media/FV1_01.webp"/><figcaption data-zh="白模">Blockout</figcaption></figure>
+    <figure><img alt="Stone walls and painted shutters" data-zh="石墙和百叶窗材质" src="../media/FV1_02.webp"/><figcaption data-zh="基础材质">Base materials</figcaption></figure>
+    <figure><img alt="Shrubs framing the doorway" data-zh="门前的灌木" src="../media/FV1_03.webp"/><figcaption data-zh="植被布置">Foliage placement</figcaption></figure>
+    <figure><img alt="Direct sunlight and cast shadows across the steps" data-zh="石阶上的光影" src="../media/F012.webp"/><figcaption data-zh="灯光调整">Lighting</figcaption></figure>
+  </div>
+</section>
+
+<section id="vegetation">
+  <div class="title"><span>02</span><h2 data-zh="程序化植被风动">Procedural Foliage Wind</h2><small data-zh="商业项目">Commercial project</small></div>
+  <p data-zh="面向库内静态植被搭建 Houdini–UE5 风动管线：按几何特征识别部件、分类生成骨架并重建枝干层级，接入 UE5 全局风场。">I built an automated Houdini–UE5 foliage wind pipeline for existing static assets. The system classifies components by geometry, generates skeletons by type and reconstructs branch hierarchies for a unified UE5 wind field.</p>
+  <div class="wind">
+    <figure class="pp2"><video aria-label="Black alder mesh, trunk, skeleton, branch flow and root views in Houdini" controls="" data-zh="Houdini 中的黑桤木网格、主干、骨架、枝干流向和根部检查" loop="" muted="" playsinline="" poster="../media/alder.webp" preload="none" src="../media/alder.mp4"></video><img alt="Black alder mesh, trunk, skeleton, branch flow and root views in Houdini" class="still" data-zh="Houdini 中的黑桤木网格、主干、骨架、枝干流向和根部检查" loading="lazy" src="../media/alder.webp"/><figcaption><strong data-zh="动态计算演示">Procedural reconstruction demo</strong><span class="copy" data-zh="从静态网格中提取骨架，连接离散枝干，推断枝干间的层级关系，烘焙 Pivot Painter 数据。">The tool extracts a skeleton from a static mesh, reconnects branches and reconstructs the branch hierarchy before baking Pivot Painter data.</span></figcaption></figure>
+    <figure class="windfield"><video aria-label="Trees, bamboo and shrubs moving in the same Unreal Engine wind field" controls="" data-zh="UE5 中同一风场下的乔木、竹子与灌木" loop="" muted="" playsinline="" poster="../media/wind.webp" preload="none" src="../media/wind.mp4"></video><img alt="Trees, bamboo and shrubs moving in the same Unreal Engine wind field" class="still" data-zh="UE5 中同一风场下的乔木、竹子与灌木" loading="lazy" src="../media/wind.webp"/><figcaption><strong data-zh="UE5 · 全局风场">UE5 · Scene-wide wind</strong><span class="copy" data-zh="由一个蓝图统一控制全局风场，通过材质参数集合（MPC）传参，在植被材质中用 WPO 驱动风动。">A single Blueprint drives wind via a Material Parameter Collection. Foliage materials use World Position Offset (WPO) for motion.</span></figcaption></figure>
+  </div>
+  <div class="stages details">
+    <figure><img alt="Black alder · Main trunk" data-zh="黑桤木 · 主干识别" loading="lazy" src="../media/trunk.webp"/><figcaption data-zh="主干识别">Main trunk</figcaption></figure>
+    <figure><img alt="Black alder · Generated skeleton" data-zh="黑桤木 · 骨架提取" loading="lazy" src="../media/skeleton.webp"/><figcaption data-zh="骨架提取">Generated skeleton</figcaption></figure>
+    <figure><img alt="Black alder · Branch flow" data-zh="黑桤木 · 枝干流向" loading="lazy" src="../media/flow.webp"/><figcaption data-zh="枝干流向">Branch flow</figcaption></figure>
+    <figure><img alt="Black alder · Root check" data-zh="黑桤木 · 根部检查" loading="lazy" src="../media/root.webp"/><figcaption data-zh="根部检查">Root check</figcaption></figure>
+  </div>
+  <div class="diagnostic">
+    <h3 data-zh="TSR 拖影优化">Reducing TSR ghosting</h3>
+    <p data-zh="将上一帧的风动偏移纳入运动矢量计算，减轻叶片间的拖影。">Using the previous frame’s wind offset restored foliage motion vectors and reduced ghosting between leaves.</p>
+  </div>
+  <div class="motion-test">
+    <figure class="vectors"><video aria-label="Yellow direction arrows across moving leaves" controls="" data-zh="叶片运动矢量可视化" loop="" muted="" playsinline="" poster="../media/vectors.webp" preload="none" src="../media/vectors.mp4"></video><img alt="Yellow direction arrows across moving leaves" class="still" data-zh="叶片运动矢量可视化" loading="lazy" src="../media/vectors.webp"/><figcaption data-zh="运动矢量">Motion vectors</figcaption></figure>
+    <figure class="tsr"><video aria-label="Same frame on both sides. Fewer trails between blades on the right." controls="" data-zh="同帧对照，右侧叶片间的拖影减少" loop="" muted="" playsinline="" poster="../media/tsr.webp" preload="none" src="../media/tsr.mp4"></video><img alt="Same frame on both sides. Fewer trails between blades on the right." class="still" data-zh="同帧对照，右侧叶片间的拖影减少" loading="lazy" src="../media/tsr.webp"/><figcaption><span data-zh="未计入上一帧 WPO">Without previous-frame WPO</span><span data-zh="计入上一帧 WPO">With previous-frame WPO</span></figcaption></figure>
+  </div>
+  <small class="test-note"><span class="copy" data-zh="TSR · 空间采样 1 × 时间采样 1 · 运动模糊 0.1 · 第 103 帧">TSR · 1 spatial × 1 temporal sample · Motion blur 0.1 · Frame 103</span><span class="speed" data-zh=" · 0.5 倍速回放"> · Half-speed replay</span></small>
+  <div class="closeups">
+    <figure><div><img alt="Trails across the gaps between leaves" data-zh="叶片间的拖影" loading="lazy" src="../media/tsr.webp"/></div><figcaption data-zh="未计入上一帧 WPO">Without previous-frame WPO</figcaption></figure>
+    <figure><div><img alt="Fewer trails between leaves at the same frame" data-zh="相同帧中叶片间的拖影减少" loading="lazy" src="../media/tsr.webp"/></div><figcaption data-zh="计入上一帧 WPO">With previous-frame WPO</figcaption></figure>
+  </div>
+</section>
+
+<section id="offshore-wind">
+  <div class="title"><span>03</span><h2 data-zh="海上风电场">Offshore Wind Farm</h2><small data-zh="商业项目">Commercial project</small></div>
+  <p data-zh="开发动态天气系统，根据降雨和日照实时调整表面湿度与反射。负责船只运动与渲染优化。">I built a dynamic weather system that links surface wetness and reflections to rainfall and sunlight. I also implemented boat motion and optimized rendering for VR.</p>
+  <div class="weather"><figure><img alt="Daylight" data-zh="日间" height="540" loading="lazy" src="../media/I017.webp" width="960"/><figcaption data-zh="日间">Daylight</figcaption></figure><figure><img alt="Sunset" data-zh="日落" height="540" loading="lazy" src="../media/I021.webp" width="960"/><figcaption data-zh="日落">Sunset</figcaption></figure></div>
+  <div class="production">
+    <div><h3 data-zh="大型海上平台 · CAD 优化">Offshore platform · CAD optimization</h3>
+    <p data-zh="针对整座海上平台的高精度 SolidWorks 模型，用 Python 和 Pixyz 自动减面，通过 MAXScript 批量生成光照贴图 UV。">I optimized the full SolidWorks model of the offshore platform for Unreal, automating mesh reduction with Python and Pixyz and lightmap UV generation with MAXScript.</p></div>
+  </div>
+  <div class="grid ocean">
+    <figure><div class="platform"><img alt="Offshore platform and its steel support structure" data-zh="大型海上平台及下方钢结构" loading="lazy" src="../media/I016.webp"/></div><figcaption data-zh="海上平台全景">Offshore platform</figcaption></figure><figure><img alt="Overcast" data-zh="阴天" loading="lazy" src="../media/I009.webp"/><figcaption data-zh="阴天">Overcast</figcaption></figure><figure><img alt="Ocean at sunset" data-zh="日落时的海面" loading="lazy" src="../media/I003.webp"/><figcaption data-zh="日落时的海面">Ocean at sunset</figcaption></figure>
+  </div>
+</section>
+
+<section id="purrfect-brews">
+  <div class="title"><span>04</span><h2>Purrfect Brews</h2><small data-zh="团队项目">Team project</small></div>
+  <p data-zh="负责游戏的水彩风格后处理 Shader，逐步调整描边、金属材质表现和屏幕空间雾。">I developed the game’s watercolor post-process shader, refining outlines, metal shading and screen-space fog.</p>
+  <div class="grid">
+    <figure><img alt="Base color &amp; outlines" data-zh="基础色块与描边" height="540" loading="lazy" src="../media/B008.webp" width="960"/><figcaption data-zh="基础色块与描边">Base color &amp; outlines</figcaption></figure>
+    <figure><img alt="Metal shading" data-zh="金属材质处理" height="540" loading="lazy" src="../media/B010.webp" width="960"/><figcaption data-zh="金属材质处理">Metal shading</figcaption></figure>
+    <figure><img alt="Screen-space fog" data-zh="加入屏幕空间雾" height="540" loading="lazy" src="../media/B011.webp" width="960"/><figcaption data-zh="加入屏幕空间雾">Screen-space fog</figcaption></figure>
+    <figure><img alt="Fog adjustments" data-zh="调整雾效" height="540" loading="lazy" src="../media/B012.webp" width="960"/><figcaption data-zh="调整雾效">Fog adjustments</figcaption></figure>
+    <figure><img alt="Final tuning" data-zh="整体微调" height="540" loading="lazy" src="../media/B014.webp" width="960"/><figcaption data-zh="整体微调">Final tuning</figcaption></figure>
+    <figure><img alt="In-game result" data-zh="游戏实机画面" height="540" loading="lazy" src="../media/B019.webp" width="960"/><figcaption data-zh="游戏实机画面">In-game result</figcaption></figure>
+  </div>
+  <h3 data-zh="程序化水晶">Procedural crystals</h3>
+  <p data-zh="在 Houdini 中搭建水晶生成器，配套的 UE 材质根据水晶簇的位置和朝向自动调整配色。">I built a crystal generator in Houdini and an Unreal shader that varies each cluster’s color with its position and orientation.</p>
+  <div class="grid crystals">
+    <figure><img alt="Houdini generator" data-zh="Houdini 生成器" height="540" loading="lazy" src="../media/B004.webp" width="960"/><figcaption data-zh="Houdini 生成器">Houdini generator</figcaption></figure><figure><img alt="Unreal material" data-zh="UE 材质节点" height="540" loading="lazy" src="../media/B017.webp" width="960"/><figcaption data-zh="UE 材质节点">Unreal material</figcaption></figure><figure><img alt="Crystal variations" data-zh="水晶形态与配色" height="540" loading="lazy" src="../media/B002.webp" width="960"/><figcaption data-zh="水晶形态与配色">Crystal variations</figcaption></figure>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="title"><span>05</span><h2>IslandGen</h2><small data-zh="个人项目">Personal project</small></div>
+  <div class="island">
+    <div><video aria-label="IslandGen terrain variations at double speed" controls="" data-zh="IslandGen 地形生成过程，2 倍速" loop="" muted="" playsinline="" poster="../media/island.webp" preload="metadata" src="../media/island.mp4"></video><img alt="IslandGen terrain and editor controls" class="still" data-zh="IslandGen 地形与工具面板" src="../media/island.webp"/></div>
+    <div><p data-zh="在 UE5 编辑器工具面板（EUW）中调整随机种子、海岸线预设、岛屿半径和高度。">A UE5 Editor Utility Widget lets artists set the seed, coastline preset, radius and elevation.</p>
+    <p data-zh="通过 HDA 在指定的 Landscape 编辑图层上重新生成地形。">A Houdini Digital Asset regenerates terrain on the selected Landscape edit layer.</p>
+    <small data-zh="编辑器录屏 · 2 倍速">Editor capture · 2× speed</small></div>
+  </div>
+  <div class="terrain-grid">
+    <figure><img src="../media/island-erosion.webp" loading="lazy" alt="Eroded coast" data-zh="自然侵蚀海岸"><figcaption data-zh="自然侵蚀海岸 · 种子 609301">Eroded coast · Seed 609301</figcaption></figure>
+    <figure><img src="../media/island-broken.webp" loading="lazy" alt="Broken coast" data-zh="破碎海岸"><figcaption data-zh="破碎海岸 · 种子 847254">Broken coast · Seed 847254</figcaption></figure>
+    <figure><img src="../media/island-broken2.webp" loading="lazy" alt="Broken coast" data-zh="破碎海岸"><figcaption data-zh="破碎海岸 · 种子 85543">Broken coast · Seed 85543</figcaption></figure>
+  </div>
+</section>
+
+<section id="automotive">
+  <div class="title"><span>06</span><h2 data-zh="汽车虚拟发布会">Automotive Virtual Launch</h2><small data-zh="商业项目">Commercial project</small></div>
+  <p data-zh="制作清漆与变色车漆材质，参与场景搭建，与程序员合作实现车漆实时定制。">I developed clear-coat and color-shifting paint materials, contributed to the environment and worked with engineers on real-time paint customization.</p>
+  <div class="paint">
+    <figure><img alt="White vehicle in a sunlit environment" data-zh="阳光下的白色车身材质" loading="lazy" src="../media/P052.webp"/></figure>
+    <div><figure><img alt="Clear-coat reflections around the tail light" data-zh="尾灯周围的清漆反射" loading="lazy" src="../media/P005.webp"/></figure><figure><img alt="Reflection along a door panel" data-zh="车门上的反射" loading="lazy" src="../media/P006.webp"/></figure></div>
+  </div>
+  <div class="grid finishes">
+    <figure><img alt="Red paint selection" data-zh="红色车漆" loading="lazy" src="../media/P058.webp"/></figure><figure><img alt="Graphite paint selection" data-zh="石墨色车漆" loading="lazy" src="../media/P060.webp"/></figure><figure><img alt="Blue paint selection" data-zh="蓝色车漆" loading="lazy" src="../media/P061.webp"/></figure>
+  </div>
+</section>
+
+</main>
+<footer><span class="copy" data-zh="尹意　/　上海">Yi Yin &nbsp; / &nbsp; Shanghai </span><a href="mailto:yinyiwork7012@gmail.com">yinyiwork7012@gmail.com ↗</a></footer>
+<script src="../language.js"></script><script src="../playback.js"></script>
+</html>
