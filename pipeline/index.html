@@ -18,6 +18,7 @@
 .platform-wide{overflow:hidden}
 .platform-wide img{transform:scale(2.05);transform-origin:19% 39%}
 #purrfect-brews h3:first-of-type{margin-top:6px}
+#cloth-tool video{background:#181a1b;object-fit:contain}
 @media screen and (max-width:740px){
  .cuts,.offshore-top{grid-template-columns:1fr;gap:14px}
  .cuts{margin-bottom:24px}
@@ -37,7 +38,7 @@
 <main>
 
 <section id="vegetation">
-  <div class="title"><span>01</span><h2 data-zh="Houdini–UE5 植被风动管线">Houdini–UE5 Foliage Wind Pipeline</h2><small data-zh="商业项目">Commercial project</small></div>
+  <div class="title"><span>01</span><h2 data-zh="Houdini–UE5 植被风动管线">Houdini–UE5 Foliage Wind Pipeline</h2><small data-zh="管线开发">Pipeline development</small></div>
   <p data-zh="面向库内静态植被搭建 Houdini–UE5 风动管线：按几何特征识别部件、分类生成骨架并重建枝干层级，接入 UE5 全局风场。">I built an automated Houdini–UE5 foliage wind pipeline for existing static assets. The system classifies components by geometry, generates skeletons by type and reconstructs branch hierarchies for a unified UE5 wind field.</p>
 
   <div class="cuts">
@@ -119,27 +120,40 @@
 </section>
 
 <section id="tools">
-  <div class="title"><span>02</span><h2>IslandGen</h2><small data-zh="个人项目">Personal project</small></div>
+  <div class="title"><span>02</span><h2>IslandGen</h2><small data-zh="工具开发">Tool development</small></div>
   <div class="island">
     <div>
       <video aria-label="IslandGen terrain variations at double speed" controls="" data-zh="IslandGen 地形生成过程，2 倍速" loop="" muted="" playsinline="" poster="../media/pipe-island.webp" preload="metadata" src="../media/pipe-island.mp4"></video>
       <img alt="IslandGen terrain and editor controls" class="still" data-zh="IslandGen 地形与工具面板" loading="lazy" src="../media/pipe-island.webp"/>
     </div>
     <div>
-      <p data-zh="通过 UE5 编辑器工具面板（EUW）调用 HDA，按种子与预设生成不同岛形。">A UE5 Editor Utility Widget (EUW) drives an HDA to generate island variations by seed and preset.</p>
-      <p data-zh="重新生成时只更新指定的 Landscape 编辑图层，不影响其他图层。">Each regeneration updates only the selected Landscape edit layer, leaving other layers intact.</p>
-      <small data-zh="编辑器录屏 · 2 倍速">Editor capture · 2× speed</small>
+      <p data-zh="UE5 编辑器面板调用 HDA，按种子与预设生成岛形。">Drives a Houdini HDA from a UE5 editor panel to generate island variations by seed and preset.</p>
+      <p data-zh="重新生成时仅更新指定的 Landscape 编辑图层。">Updates only the target Landscape edit layer on regeneration.</p>
     </div>
   </div>
   <div class="terrain-grid">
-    <figure><img src="../media/island-erosion.webp" loading="lazy" alt="Eroded coast" data-zh="自然侵蚀海岸"><figcaption data-zh="自然侵蚀海岸 · 种子 609301">Eroded coast · Seed 609301</figcaption></figure>
-    <figure><img src="../media/island-broken.webp" loading="lazy" alt="Broken coast" data-zh="破碎海岸"><figcaption data-zh="破碎海岸 · 种子 847254">Broken coast · Seed 847254</figcaption></figure>
-    <figure><img src="../media/island-broken2.webp" loading="lazy" alt="Broken coast" data-zh="破碎海岸"><figcaption data-zh="破碎海岸 · 种子 85543">Broken coast · Seed 85543</figcaption></figure>
+    <figure><img src="../media/island-erosion.webp" loading="lazy" alt="Eroded coast" data-zh="自然侵蚀海岸"><figcaption data-zh="自然侵蚀海岸">Eroded coast</figcaption></figure>
+    <figure><img src="../media/island-broken.webp" loading="lazy" alt="Broken coast" data-zh="破碎海岸"><figcaption data-zh="破碎海岸">Broken coast</figcaption></figure>
+    <figure><img src="../media/island-broken2.webp" loading="lazy" alt="Broken coast" data-zh="破碎海岸"><figcaption data-zh="破碎海岸">Broken coast</figcaption></figure>
+  </div>
+</section>
+
+<section id="cloth-tool">
+  <div class="title"><span>03</span><h2 data-zh="UE5 布料权重自动生成工具">UE5 Cloth Auto Weight</h2><small data-zh="工具开发">Tool development</small></div>
+  <div class="island">
+    <div>
+      <video aria-label="UE5 Cloth Auto Weight plugin demo" controls="" data-zh="UE5 布料权重自动生成工具演示" loop="" muted="" playsinline="" poster="../media/pipe-cloth.webp" preload="metadata" src="../media/pipe-cloth.mp4"></video>
+      <img alt="UE5 Cloth Auto Weight panel and viewport" class="still" data-zh="UE5 布料权重自动生成工具面板与视口" loading="lazy" src="../media/pipe-cloth.webp"/>
+    </div>
+    <div>
+      <p data-zh="从服装网格边界识别上下沿，沿布面以测地距离生成 Max Distance 初始权重，无需逐件手绘。">Detects top and bottom edges from garment mesh boundaries and computes initial Max Distance weights by geodesic distance, avoiding manual painting.</p>
+      <p data-zh="在同一 UE5 编辑器面板内完成布料绑定、权重调整与解算参数预设。">Handles cloth binding, weight refinement and solver presets within a single UE5 editor panel.</p>
+    </div>
   </div>
 </section>
 
 <section id="offshore-wind">
-  <div class="title"><span>03</span><h2 data-zh="海上风电场">Offshore Wind Farm</h2><small data-zh="商业项目">Commercial project</small></div>
+  <div class="title"><span>04</span><h2 data-zh="海上风电场">Offshore Wind Farm</h2><small data-zh="资产优化">Asset optimization</small></div>
   <div class="offshore-top">
     <figure>
       <div class="platform-wide"><img alt="Offshore platform in Unreal" data-zh="UE 中的海上平台" loading="lazy" src="../media/I016.webp"/></div>
@@ -147,8 +161,7 @@
     </figure>
     <div class="production">
       <div>
-        <h3 data-zh="CAD 减面与光照贴图 UV">CAD reduction &amp; lightmap UVs</h3>
-        <p data-zh="用 Python 和 Pixyz 对 SolidWorks 模型自动减面，并用 MAXScript 开发 3ds Max 插件，批量展开光照贴图 UV。">I automated SolidWorks mesh reduction with Python and Pixyz, and wrote a MAXScript plugin in 3ds Max to unwrap lightmap UVs in batches.</p>
+        <p data-zh="平台由工业 CAD 模型减面并展 UV 后导入 UE，保留主体结构，满足静态烘焙与 VR 实时运行。">Imported into Unreal from an industrial CAD model after mesh reduction and lightmap UVs, preserving structure for baked VR rendering.</p>
       </div>
     </div>
   </div>
@@ -159,7 +172,7 @@
 </section>
 
 <section id="purrfect-brews">
-  <div class="title"><span>04</span><h2>Purrfect Brews</h2><small data-zh="团队项目">Team project</small></div>
+  <div class="title"><span>05</span><h2>Purrfect Brews</h2><small data-zh="程序化与 Shader">Procedural &amp; shaders</small></div>
   <h3 data-zh="程序化水晶">Procedural crystals</h3>
   <p data-zh="在 Houdini 中搭建水晶簇生成器，配套 UE 材质按位置与朝向自动变色。">A Houdini generator creates crystal clusters paired with an Unreal material that shifts color by position and orientation.</p>
   <div class="grid crystals">
@@ -177,7 +190,7 @@
 </section>
 
 <section id="flowered-corner">
-  <div class="title"><span>05</span><h2>The Flowered Corner</h2><small data-zh="个人项目">Personal project</small></div>
+  <div class="title"><span>06</span><h2>The Flowered Corner</h2><small data-zh="场景制作">Environment art</small></div>
   <p data-zh="独立完成全流程场景制作，从建模到材质，到最终的场景搭建与打光。">Solo full-environment production, from modeling and materials to final scene assembly and lighting.</p>
   <div class="hero">
     <img alt="Sunlight on the stone steps of a flower-lined courtyard" data-zh="阳光洒在开满鲜花的庭院石阶上" height="540" loading="lazy" src="../media/F003.webp" width="960"/>
